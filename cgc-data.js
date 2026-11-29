@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-11-29T10:17:01-07:00",
+  generatedAt: "2026-11-29T10:17:57-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -10,14 +10,29 @@ window.CGC_DATA = {
     "brand": "Mark's Work Wearhouse",
     "ref": "GCFC-S27015",
     "faceValue": "350",
-    "saleValue": "297.5",
-    "discount": "0.15",
+    "saleValue": "282.62",
+    "discount": "0.1925",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2919b663e5f92ff066842.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-11-28T10:08:24.785-07:00",
     "expiresAt": "2026-12-01T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
+  },
+  {
+    "sheetRow": 820,
+    "createdAt": "2026-11-27T07:00:00.000Z",
+    "brand": "Roots Canada",
+    "ref": "GCFC-K69826",
+    "faceValue": "50",
+    "saleValue": "40.37",
+    "discount": "0.1926",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f25a71590487fe57d6cc47.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-11-27T09:41:46-07:00",
+    "expiresAt": "2100-01-01T00:59:00.000-07:00",
+    "saleRoute": "FAST_CASH",
+    "nonExpiring": true
   },
   {
     "sheetRow": 821,
