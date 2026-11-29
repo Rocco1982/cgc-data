@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-11-29T04:52:02-07:00",
+  generatedAt: "2026-11-29T05:01:58-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -30,7 +30,7 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2919b663e5f92ff066842.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-11-28T10:08:24.785-07:00",
-    "expiresAt": "2099-12-31T23:59:00.000-07:00",
+    "expiresAt": "2026-12-01T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
@@ -65,51 +65,6 @@ window.CGC_DATA = {
     "nonExpiring": true
   },
   {
-    "sheetRow": 815,
-    "createdAt": "2026-11-26T07:00:00.000Z",
-    "brand": "Melanie Lyne",
-    "ref": "GCFC-F22467",
-    "faceValue": "225.99",
-    "saleValue": "182.49",
-    "discount": "0.1925",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a69642c4869c3e7fe0bf158.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-11-26T10:58:12-07:00",
-    "expiresAt": "2099-12-31T23:59:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
-    "sheetRow": 816,
-    "createdAt": "2026-11-26T07:00:00.000Z",
-    "brand": "Melanie Lyne",
-    "ref": "GCFC-F22467C2",
-    "faceValue": "167.99",
-    "saleValue": "135.65",
-    "discount": "0.1925",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a69642c4869c3e7fe0bf158.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-11-26T10:58:12-07:00",
-    "expiresAt": "2099-12-31T23:59:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
-    "sheetRow": 817,
-    "createdAt": "2026-11-26T07:00:00.000Z",
-    "brand": "Melanie Lyne",
-    "ref": "GCFC-F22467C3",
-    "faceValue": "341.25",
-    "saleValue": "275.56",
-    "discount": "0.1925",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a69642c4869c3e7fe0bf158.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-11-26T10:58:12-07:00",
-    "expiresAt": "2099-12-31T23:59:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
     "sheetRow": 818,
     "createdAt": "2026-11-26T07:00:00.000Z",
     "brand": "Melanie Lyne",
@@ -120,7 +75,7 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a69642c4869c3e7fe0bf158.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-11-27T09:18:12-07:00",
-    "expiresAt": "2099-12-31T23:59:00.000-07:00",
+    "expiresAt": "2026-11-30T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
