@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-11-30T13:11:10-07:00",
+  generatedAt: "2026-11-30T13:18:06-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -25,8 +25,8 @@ window.CGC_DATA = {
     "brand": "LCBO",
     "ref": "GCFC-E66199",
     "faceValue": "50",
-    "saleValue": "42.5",
-    "discount": "0.15",
+    "saleValue": "40.37",
+    "discount": "0.1926",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f01235fa0a66d4caa86e13.jfif",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-11-29T13:13:23.108-07:00",
