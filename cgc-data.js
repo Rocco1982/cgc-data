@@ -1,9 +1,24 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-01T01:34:01-07:00",
+  generatedAt: "2026-12-01T01:48:22-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
   deals: [
+  {
+    "sheetRow": 840,
+    "createdAt": "2026-12-01T07:00:00.000Z",
+    "brand": "Winners",
+    "ref": "GCFC-L78334",
+    "faceValue": "335.98",
+    "saleValue": "285.58",
+    "discount": "0.15",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f25afefab44d4020b4705d.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-01T01:48:19.435-07:00",
+    "expiresAt": "2026-12-04T01:48:19.436-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
+  },
   {
     "sheetRow": 836,
     "createdAt": "2026-11-29T07:00:00.000Z",
