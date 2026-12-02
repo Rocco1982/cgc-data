@@ -1,9 +1,24 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-02T11:22:17-07:00",
+  generatedAt: "2026-12-02T11:37:12-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
   deals: [
+  {
+    "sheetRow": 845,
+    "createdAt": "2026-12-02T07:00:00.000Z",
+    "brand": "A&W",
+    "ref": "GCFC-G63938",
+    "faceValue": "50",
+    "saleValue": "42.5",
+    "discount": "0.15",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f00e08717d5dd4e18e3bb3.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-02T11:37:06.664-07:00",
+    "expiresAt": "2100-01-01T00:59:00.000-07:00",
+    "saleRoute": "FAST_CASH",
+    "nonExpiring": true
+  },
   {
     "sheetRow": 840,
     "createdAt": "2026-12-01T07:00:00.000Z",
