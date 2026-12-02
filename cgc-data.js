@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-02T12:00:17-07:00",
+  generatedAt: "2026-12-02T12:03:37-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -50,21 +50,6 @@ window.CGC_DATA = {
     "nonExpiring": true
   },
   {
-    "sheetRow": 836,
-    "createdAt": "2026-11-29T07:00:00.000Z",
-    "brand": "Ultimate Dining",
-    "ref": "GCFC-W20609",
-    "faceValue": "32.27",
-    "saleValue": "26.06",
-    "discount": "0.1924",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f256d2032865e20a983b77.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-11-29T15:56:30.417-07:00",
-    "expiresAt": "2100-01-01T00:59:00.000-07:00",
-    "saleRoute": "FAST_CASH",
-    "nonExpiring": true
-  },
-  {
     "sheetRow": 820,
     "createdAt": "2026-11-27T07:00:00.000Z",
     "brand": "Roots Canada",
@@ -93,6 +78,21 @@ window.CGC_DATA = {
     "expiresAt": "2100-01-01T00:59:00.000-07:00",
     "saleRoute": "FAST_CASH",
     "nonExpiring": true
+  },
+  {
+    "sheetRow": 815,
+    "createdAt": "2026-11-26T07:00:00.000Z",
+    "brand": "Melanie Lyne",
+    "ref": "GCFC-F22467",
+    "faceValue": "225.99",
+    "saleValue": "192.09",
+    "discount": "0.15",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a69642c4869c3e7fe0bf158.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-02 12:01:55",
+    "expiresAt": "2026-12-05T00:00:00.000-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
   },
   {
     "sheetRow": 818,
