@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-04T04:20:04-07:00",
+  generatedAt: "2026-12-04T04:34:02-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -15,7 +15,7 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2be62590487fe57ea91fd.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-03T18:10:37.784-07:00",
-    "expiresAt": "2099-12-31T23:59:00.000-07:00",
+    "expiresAt": "2026-12-06T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
@@ -45,7 +45,7 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f25e7c590487fe57d7ddd2.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-02T16:37:24.847-07:00",
-    "expiresAt": "2099-12-31T23:59:00.000-07:00",
+    "expiresAt": "2026-12-05T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
@@ -60,7 +60,7 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2919b663e5f92ff066842.png",
     "marketStatus": "buyer_interest",
     "listedAt": "12/2/2026",
-    "expiresAt": "2099-12-31T23:59:00.000-07:00",
+    "expiresAt": "2026-12-05T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
@@ -105,7 +105,7 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a69642c4869c3e7fe0bf158.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-02 12:01:55",
-    "expiresAt": "2099-12-31T23:59:00.000-07:00",
+    "expiresAt": "2026-12-05T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
@@ -120,7 +120,7 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a69642c4869c3e7fe0bf158.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-02 12:31:47",
-    "expiresAt": "2099-12-31T23:59:00.000-07:00",
+    "expiresAt": "2026-12-05T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
@@ -135,7 +135,7 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a69642c4869c3e7fe0bf158.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-02 12:31:51",
-    "expiresAt": "2099-12-31T23:59:00.000-07:00",
+    "expiresAt": "2026-12-05T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
