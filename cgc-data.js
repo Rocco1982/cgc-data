@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-05T07:16:03-07:00",
+  generatedAt: "2026-12-05T07:30:58-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -18,36 +18,6 @@ window.CGC_DATA = {
     "expiresAt": "2026-12-07T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
-  },
-  {
-    "sheetRow": 851,
-    "createdAt": "2026-12-04T07:00:00.000Z",
-    "brand": "Winners",
-    "ref": "GCFC-C65073",
-    "faceValue": "50",
-    "saleValue": "45",
-    "discount": "0.1",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f25afefab44d4020b4705d.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-05T01:48:18.734-07:00",
-    "expiresAt": "2100-01-01T00:59:00.000-07:00",
-    "saleRoute": "FAST_CASH",
-    "nonExpiring": true
-  },
-  {
-    "sheetRow": 849,
-    "createdAt": "2026-12-03T07:00:00.000Z",
-    "brand": "Sephora",
-    "ref": "GCFC-E75922",
-    "faceValue": "50",
-    "saleValue": "45",
-    "discount": "0.1",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2581bfc17decc45fa0373.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-04T21:27:22.147-07:00",
-    "expiresAt": "2100-01-01T00:59:00.000-07:00",
-    "saleRoute": "FAST_CASH",
-    "nonExpiring": true
   },
   {
     "sheetRow": 820,
