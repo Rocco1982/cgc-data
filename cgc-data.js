@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-07T18:42:04-07:00",
+  generatedAt: "2026-12-07T18:45:56-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -18,6 +18,21 @@ window.CGC_DATA = {
     "expiresAt": "2026-12-10T08:47:59.703-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
+  },
+  {
+    "sheetRow": 864,
+    "createdAt": "2026-12-07T07:00:00.000Z",
+    "brand": "Cineplex",
+    "ref": "GCFC-X78455",
+    "faceValue": "50",
+    "saleValue": "45",
+    "discount": "0.1",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2910a590487fe57e33592.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-07T18:45:27.489-07:00",
+    "expiresAt": "2100-01-01T00:59:00.000-07:00",
+    "saleRoute": "FAST_CASH",
+    "nonExpiring": true
   },
   {
     "sheetRow": 855,
