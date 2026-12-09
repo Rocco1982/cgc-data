@@ -1,9 +1,24 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-08T23:42:13-07:00",
+  generatedAt: "2026-12-08T23:46:52-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
   deals: [
+  {
+    "sheetRow": 868,
+    "createdAt": "2026-12-08T07:00:00.000Z",
+    "brand": "Costco",
+    "ref": "GCFC-W51805",
+    "faceValue": "92.63",
+    "saleValue": "83.37",
+    "discount": "0.1",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f250dc590487fe57d43bd2.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-08T23:46:49.100-07:00",
+    "expiresAt": "2026-12-11T23:46:49.100-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
+  },
   {
     "sheetRow": 857,
     "createdAt": "2026-12-07T07:00:00.000Z",
