@@ -1,9 +1,24 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-09T06:03:58-07:00",
+  generatedAt: "2026-12-09T06:16:47-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
   deals: [
+  {
+    "sheetRow": 870,
+    "createdAt": "2026-12-09T07:00:00.000Z",
+    "brand": "Loblaws",
+    "ref": "GCFC-R92196",
+    "faceValue": "169.25",
+    "saleValue": "152.32",
+    "discount": "0.1",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f25976e84e52bef4c74fdb.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-09T06:16:45.869-07:00",
+    "expiresAt": "2026-12-12T06:16:45.869-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
+  },
   {
     "sheetRow": 868,
     "createdAt": "2026-12-08T07:00:00.000Z",
