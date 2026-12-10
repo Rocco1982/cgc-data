@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-10T08:07:05-07:00",
+  generatedAt: "2026-12-10T08:09:03-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -10,8 +10,8 @@ window.CGC_DATA = {
     "brand": "Air Canada",
     "ref": "GCFC-W38728",
     "faceValue": "674.02",
-    "saleValue": "606.62",
-    "discount": "0.1",
+    "saleValue": "572.92",
+    "discount": "0.15",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/693b130553781f30bf28f067.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-09T00:08:08.958-07:00",
