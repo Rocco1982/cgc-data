@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-12T13:03:57-07:00",
+  generatedAt: "2026-12-12T13:17:18-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -31,6 +31,21 @@ window.CGC_DATA = {
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-12T12:26:46.445-07:00",
     "expiresAt": "2026-12-15T12:26:46.446-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
+  },
+  {
+    "sheetRow": 884,
+    "createdAt": "2026-12-12T07:00:00.000Z",
+    "brand": "LCBO",
+    "ref": "GCFC-G71275",
+    "faceValue": "60",
+    "saleValue": "54",
+    "discount": "0.1",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f01235fa0a66d4caa86e13.jfif",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-12T13:17:15.964-07:00",
+    "expiresAt": "2026-12-15T13:17:15.964-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
