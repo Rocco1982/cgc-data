@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-14T16:30:29-07:00",
+  generatedAt: "2026-12-14T16:30:46-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -31,21 +31,6 @@ window.CGC_DATA = {
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-13T22:29:17.181-07:00",
     "expiresAt": "2026-12-16T00:00:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
-    "sheetRow": 886,
-    "createdAt": "2026-12-12T07:00:00.000Z",
-    "brand": "Home Depot",
-    "ref": "GCFC-D34543",
-    "faceValue": "293",
-    "saleValue": "249.05",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f297f8590487fe57e44e67.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-12T18:37:19.811-07:00",
-    "expiresAt": "2026-12-15T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
