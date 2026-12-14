@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-13T18:40:05-07:00",
+  generatedAt: "2026-12-13T18:49:58-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -30,21 +30,6 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2919b663e5f92ff066842.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-13T12:32:22.638-07:00",
-    "expiresAt": "2100-01-01T00:59:00.000-07:00",
-    "saleRoute": "FAST_CASH",
-    "nonExpiring": true
-  },
-  {
-    "sheetRow": 896,
-    "createdAt": "2026-12-13T07:00:00.000Z",
-    "brand": "Apple Store",
-    "ref": "GCFC-A23308",
-    "faceValue": "50",
-    "saleValue": "45",
-    "discount": "0.1",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f24e48663e5f92fff67b45.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-13T15:58:54.569-07:00",
     "expiresAt": "2100-01-01T00:59:00.000-07:00",
     "saleRoute": "FAST_CASH",
     "nonExpiring": true
