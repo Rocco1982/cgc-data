@@ -1,39 +1,9 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-15T11:37:57-07:00",
+  generatedAt: "2026-12-15T11:38:57-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
   deals: [
-  {
-    "sheetRow": 902,
-    "createdAt": "2026-12-14T07:00:00.000Z",
-    "brand": "Winners",
-    "ref": "GCFC-K63379",
-    "faceValue": "100",
-    "saleValue": "90",
-    "discount": "0.1",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f25afefab44d4020b4705d.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-14T21:25:56.118-07:00",
-    "expiresAt": "2026-12-17T00:00:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
-    "sheetRow": 895,
-    "createdAt": "2026-12-13T07:00:00.000Z",
-    "brand": "Mark's Work Wearhouse",
-    "ref": "GCFC-C27708",
-    "faceValue": "50",
-    "saleValue": "42.5",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2919b663e5f92ff066842.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-13T12:32:22.638-07:00",
-    "expiresAt": "2100-01-01T00:59:00.000-07:00",
-    "saleRoute": "FAST_CASH",
-    "nonExpiring": true
-  },
   {
     "sheetRow": 898,
     "createdAt": "2026-12-13T07:00:00.000Z",
