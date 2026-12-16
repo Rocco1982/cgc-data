@@ -1,11 +1,11 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-16T15:43:00-07:00",
+  generatedAt: "2026-12-16T15:44:59-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
   deals: [
   {
-    "sheetRow": 917,
+    "sheetRow": 918,
     "createdAt": "2026-12-16T07:00:00.000Z",
     "brand": "Bath & Body Works",
     "ref": "GCFC-T31642",
@@ -20,7 +20,7 @@ window.CGC_DATA = {
     "nonExpiring": true
   },
   {
-    "sheetRow": 918,
+    "sheetRow": 919,
     "createdAt": "2026-12-16T07:00:00.000Z",
     "brand": "Canadian Tire",
     "ref": "GCFC-K74548",
@@ -35,7 +35,7 @@ window.CGC_DATA = {
     "nonExpiring": false
   },
   {
-    "sheetRow": 919,
+    "sheetRow": 920,
     "createdAt": "2026-12-16T07:00:00.000Z",
     "brand": "Starbucks",
     "ref": "GCFC-Y94982",
@@ -50,7 +50,7 @@ window.CGC_DATA = {
     "nonExpiring": true
   },
   {
-    "sheetRow": 920,
+    "sheetRow": 921,
     "createdAt": "2026-12-16T07:00:00.000Z",
     "brand": "Walmart",
     "ref": "GCFC-J18917",
@@ -65,7 +65,7 @@ window.CGC_DATA = {
     "nonExpiring": true
   },
   {
-    "sheetRow": 921,
+    "sheetRow": 922,
     "createdAt": "2026-12-16T07:00:00.000Z",
     "brand": "Walmart",
     "ref": "GCFC-V39370",
