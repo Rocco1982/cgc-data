@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-17T15:37:05-07:00",
+  generatedAt: "2026-12-17T15:43:04-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -40,8 +40,8 @@ window.CGC_DATA = {
     "brand": "Canadian Tire",
     "ref": "GCFC-K74548",
     "faceValue": "75",
-    "saleValue": "67.5",
-    "discount": "0.1",
+    "saleValue": "63.75",
+    "discount": "0.15",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f24f04e84e52bef4c47172.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-16T15:39:00-07:00",
