@@ -1,24 +1,9 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-16T19:30:31-07:00",
+  generatedAt: "2026-12-16T19:30:54-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
   deals: [
-  {
-    "sheetRow": 918,
-    "createdAt": "2026-12-16T07:00:00.000Z",
-    "brand": "Bath & Body Works",
-    "ref": "GCFC-T31642",
-    "faceValue": "50",
-    "saleValue": "45",
-    "discount": "0.1",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a696473b4176d3727c9a40b.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-16T15:39:00-07:00",
-    "expiresAt": "2100-01-01T00:59:00.000-07:00",
-    "saleRoute": "FAST_CASH",
-    "nonExpiring": true
-  },
   {
     "sheetRow": 919,
     "createdAt": "2026-12-16T07:00:00.000Z",
