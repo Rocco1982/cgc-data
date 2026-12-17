@@ -1,9 +1,24 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-17T11:24:05-07:00",
+  generatedAt: "2026-12-17T11:38:59-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
   deals: [
+  {
+    "sheetRow": 928,
+    "createdAt": "2026-12-17T07:00:00.000Z",
+    "brand": "Walmart",
+    "ref": "GCFC-T18260",
+    "faceValue": "50",
+    "saleValue": "45",
+    "discount": "0.1",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f25113663e5f92fff74bee.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-17T18:38:16.778Z",
+    "expiresAt": "2100-01-01T00:59:00.000-07:00",
+    "saleRoute": "FAST_CASH",
+    "nonExpiring": true
+  },
   {
     "sheetRow": 919,
     "createdAt": "2026-12-16T07:00:00.000Z",
@@ -30,6 +45,36 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2518c6630fc6c0b598b91.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-16T15:39:00-07:00",
+    "expiresAt": "2100-01-01T00:59:00.000-07:00",
+    "saleRoute": "FAST_CASH",
+    "nonExpiring": true
+  },
+  {
+    "sheetRow": 925,
+    "createdAt": "2026-12-16T07:00:00.000Z",
+    "brand": "Bass Pro Shop",
+    "ref": "GCFC-P47429",
+    "faceValue": "146.79",
+    "saleValue": "132.11",
+    "discount": "0.1",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f4de30bbacf0a05611c5ad.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-17T18:38:16.778Z",
+    "expiresAt": "2026-12-20T11:38:16.778-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
+  },
+  {
+    "sheetRow": 909,
+    "createdAt": "2026-12-15T07:00:00.000Z",
+    "brand": "Staples",
+    "ref": "GCFC-Y13206",
+    "faceValue": "50",
+    "saleValue": "45",
+    "discount": "0.1",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f25e7c590487fe57d7ddd2.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-17T18:38:16.778Z",
     "expiresAt": "2100-01-01T00:59:00.000-07:00",
     "saleRoute": "FAST_CASH",
     "nonExpiring": true
