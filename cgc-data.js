@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-19T23:45:03-07:00",
+  generatedAt: "2026-12-20T00:02:09-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -33,21 +33,6 @@ window.CGC_DATA = {
     "expiresAt": "2100-01-01T00:59:00.000-07:00",
     "saleRoute": "FAST_CASH",
     "nonExpiring": true
-  },
-  {
-    "sheetRow": 925,
-    "createdAt": "2026-12-16T07:00:00.000Z",
-    "brand": "Bass Pro Shop",
-    "ref": "GCFC-P47429",
-    "faceValue": "146.79",
-    "saleValue": "124.77",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f4de30bbacf0a05611c5ad.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-17T18:38:16.778Z",
-    "expiresAt": "2026-12-20T00:00:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
   },
   {
     "sheetRow": 820,
