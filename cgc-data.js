@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-23T23:47:56-07:00",
+  generatedAt: "2026-12-24T00:02:59-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -140,21 +140,6 @@ window.CGC_DATA = {
     "nonExpiring": true
   },
   {
-    "sheetRow": 932,
-    "createdAt": "2026-12-17T07:00:00.000Z",
-    "brand": "Mark's Work Wearhouse",
-    "ref": "GCFC-W28936",
-    "faceValue": "100",
-    "saleValue": "85",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2919b663e5f92ff066842.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "12/21/2026",
-    "expiresAt": "2026-12-24T00:00:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
     "sheetRow": 923,
     "createdAt": "2026-12-16T07:00:00.000Z",
     "brand": "Netflix",
@@ -166,21 +151,6 @@ window.CGC_DATA = {
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-23T22:12:19.694-07:00",
     "expiresAt": "2026-12-26T22:12:19.695-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
-    "sheetRow": 925,
-    "createdAt": "2026-12-16T07:00:00.000Z",
-    "brand": "Bass Pro Shop",
-    "ref": "GCFC-P47429",
-    "faceValue": "146.79",
-    "saleValue": "124.77",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f4de30bbacf0a05611c5ad.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-21 12:46:53",
-    "expiresAt": "2026-12-24T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
@@ -213,21 +183,6 @@ window.CGC_DATA = {
     "expiresAt": "2100-01-01T00:59:00.000-07:00",
     "saleRoute": "FAST_CASH",
     "nonExpiring": true
-  },
-  {
-    "sheetRow": 818,
-    "createdAt": "2026-11-26T07:00:00.000Z",
-    "brand": "Melanie Lyne",
-    "ref": "GCFC-T90879",
-    "faceValue": "200",
-    "saleValue": "153.42",
-    "discount": "0.2329",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a69642c4869c3e7fe0bf158.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-21 12:46:46",
-    "expiresAt": "2026-12-24T00:00:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
   },
   {
     "sheetRow": 781,
