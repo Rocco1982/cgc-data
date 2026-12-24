@@ -1,24 +1,9 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-24T00:27:13-07:00",
+  generatedAt: "2026-12-24T00:30:47-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
   deals: [
-  {
-    "sheetRow": 963,
-    "createdAt": "2026-12-23T07:00:00.000Z",
-    "brand": "Best Buy",
-    "ref": "GCFC-W33757",
-    "faceValue": "63",
-    "saleValue": "56.7",
-    "discount": "0.1",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f24fa6f50d9ecd2e236fb4.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-23T12:21:17.973-07:00",
-    "expiresAt": "2026-12-26T12:21:17.974-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
   {
     "sheetRow": 964,
     "createdAt": "2026-12-23T07:00:00.000Z",
