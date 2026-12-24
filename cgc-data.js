@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-24T08:09:01-07:00",
+  generatedAt: "2026-12-24T08:23:01-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -55,8 +55,8 @@ window.CGC_DATA = {
     "brand": "One4all",
     "ref": "GCFC-Z13414",
     "faceValue": "160",
-    "saleValue": "144",
-    "discount": "0.1",
+    "saleValue": "136",
+    "discount": "0.15",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2938df50d9ecd2e3348d5.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-22T23:12:11.831-07:00",
@@ -85,8 +85,8 @@ window.CGC_DATA = {
     "brand": "Sephora",
     "ref": "GCFC-Q96976",
     "faceValue": "50",
-    "saleValue": "45",
-    "discount": "0.1",
+    "saleValue": "42.5",
+    "discount": "0.15",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2581bfc17decc45fa0373.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-22T18:11:19.373-07:00",
