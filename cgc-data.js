@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-24T16:24:03-07:00",
+  generatedAt: "2026-12-24T16:31:53-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -46,21 +46,6 @@ window.CGC_DATA = {
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-23T18:37:54.698-07:00",
     "expiresAt": "2026-12-26T00:00:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
-    "sheetRow": 958,
-    "createdAt": "2026-12-22T07:00:00.000Z",
-    "brand": "One4all",
-    "ref": "GCFC-Z13414",
-    "faceValue": "160",
-    "saleValue": "136",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2938df50d9ecd2e3348d5.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-22T23:12:11.831-07:00",
-    "expiresAt": "2026-12-25T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
