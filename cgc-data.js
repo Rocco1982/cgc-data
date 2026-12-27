@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-27T09:43:55-07:00",
+  generatedAt: "2026-12-27T09:53:05-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -25,8 +25,8 @@ window.CGC_DATA = {
     "brand": "Staples",
     "ref": "GCFC-N52525",
     "faceValue": "494.46",
-    "saleValue": "445.01",
-    "discount": "0.1",
+    "saleValue": "420.29",
+    "discount": "0.15",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f25e7c590487fe57d7ddd2.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-26T09:12:39.502-07:00",
