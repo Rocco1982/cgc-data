@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-27T23:58:57-07:00",
+  generatedAt: "2026-12-28T00:18:01-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -125,36 +125,6 @@ window.CGC_DATA = {
     "nonExpiring": false
   },
   {
-    "sheetRow": 982,
-    "createdAt": "2026-12-25T07:00:00.000Z",
-    "brand": "Home Depot",
-    "ref": "GCFC-Y49492",
-    "faceValue": "125",
-    "saleValue": "106.25",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f297f8590487fe57e44e67.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-25T16:03:48.248-07:00",
-    "expiresAt": "2026-12-28T00:00:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
-    "sheetRow": 984,
-    "createdAt": "2026-12-25T07:00:00.000Z",
-    "brand": "Melanie Lyne",
-    "ref": "GCFC-W89536",
-    "faceValue": "67.79",
-    "saleValue": "57.62",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a69642c4869c3e7fe0bf158.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-25T18:28:32.907-07:00",
-    "expiresAt": "2026-12-28T00:00:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
     "sheetRow": 975,
     "createdAt": "2026-12-24T07:00:00.000Z",
     "brand": "Cactus Club",
@@ -168,36 +138,6 @@ window.CGC_DATA = {
     "expiresAt": "2100-01-01T00:59:00.000-07:00",
     "saleRoute": "FAST_CASH",
     "nonExpiring": true
-  },
-  {
-    "sheetRow": 949,
-    "createdAt": "2026-12-20T07:00:00.000Z",
-    "brand": "Air Canada",
-    "ref": "GCFC-W37621",
-    "faceValue": "310.8",
-    "saleValue": "264.18",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/693b130553781f30bf28f067.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "12/25/2026",
-    "expiresAt": "2026-12-28T00:00:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
-    "sheetRow": 932,
-    "createdAt": "2026-12-17T07:00:00.000Z",
-    "brand": "Mark's Work Wearhouse",
-    "ref": "GCFC-W28936",
-    "faceValue": "100",
-    "saleValue": "85",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2919b663e5f92ff066842.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "12/25/2026",
-    "expiresAt": "2026-12-28T00:00:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
   },
   {
     "sheetRow": 820,
