@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-28T04:03:56-07:00",
+  generatedAt: "2026-12-28T04:23:00-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -15,7 +15,7 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f4de30bbacf0a05611c5ad.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-27T16:55:45.088-07:00",
-    "expiresAt": "2026-12-30T16:55:45.088-07:00",
+    "expiresAt": "2099-12-31T23:59:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
@@ -45,7 +45,7 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f25113663e5f92fff74bee.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-27T13:37:05.778-07:00",
-    "expiresAt": "2026-12-30T13:37:05.779-07:00",
+    "expiresAt": "2099-12-31T23:59:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
@@ -75,7 +75,7 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2581bfc17decc45fa0373.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-27T17:22:08.039-07:00",
-    "expiresAt": "2026-12-30T17:22:08.040-07:00",
+    "expiresAt": "2099-12-31T23:59:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
@@ -120,7 +120,37 @@ window.CGC_DATA = {
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2518c6630fc6c0b598b91.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-26T00:40:49.348-07:00",
-    "expiresAt": "2026-12-29T00:00:00.000-07:00",
+    "expiresAt": "2099-12-31T23:59:00.000-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
+  },
+  {
+    "sheetRow": 982,
+    "createdAt": "2026-12-25T07:00:00.000Z",
+    "brand": "Home Depot",
+    "ref": "GCFC-Y49492",
+    "faceValue": "125",
+    "saleValue": "106.25",
+    "discount": "0.15",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f297f8590487fe57e44e67.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-25T16:03:48.248-07:00",
+    "expiresAt": "2099-12-31T23:59:00.000-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
+  },
+  {
+    "sheetRow": 984,
+    "createdAt": "2026-12-25T07:00:00.000Z",
+    "brand": "Melanie Lyne",
+    "ref": "GCFC-W89536",
+    "faceValue": "67.79",
+    "saleValue": "57.62",
+    "discount": "0.15",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a69642c4869c3e7fe0bf158.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-25T18:28:32.907-07:00",
+    "expiresAt": "2099-12-31T23:59:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
