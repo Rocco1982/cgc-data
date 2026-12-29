@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-29T09:17:07-07:00",
+  generatedAt: "2026-12-29T09:22:00-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -70,8 +70,8 @@ window.CGC_DATA = {
     "brand": "Burger King",
     "ref": "GCFC-N99403",
     "faceValue": "30",
-    "saleValue": "27",
-    "discount": "0.1",
+    "saleValue": "25.5",
+    "discount": "0.15",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a69646f687db4bb53ac4678.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-27T17:30:14.168-07:00",
