@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-28T18:12:12-07:00",
+  generatedAt: "2026-12-28T18:38:58-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -133,6 +133,21 @@ window.CGC_DATA = {
     "saleValue": "279.72",
     "discount": "0.1",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/693b130553781f30bf28f067.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "12/28/2026",
+    "expiresAt": "2026-12-31T00:00:00.000-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
+  },
+  {
+    "sheetRow": 932,
+    "createdAt": "2026-12-17T07:00:00.000Z",
+    "brand": "Mark's Work Wearhouse",
+    "ref": "GCFC-W28936",
+    "faceValue": "100",
+    "saleValue": "90",
+    "discount": "0.1",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2919b663e5f92ff066842.png",
     "marketStatus": "buyer_interest",
     "listedAt": "12/28/2026",
     "expiresAt": "2026-12-31T00:00:00.000-07:00",
