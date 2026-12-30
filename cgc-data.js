@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-30T10:52:23-07:00",
+  generatedAt: "2026-12-30T11:03:30-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -70,8 +70,8 @@ window.CGC_DATA = {
     "brand": "Sobeys",
     "ref": "GCFC-J89641",
     "faceValue": "100",
-    "saleValue": "90",
-    "discount": "0.1",
+    "saleValue": "85",
+    "discount": "0.15",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2be62590487fe57ea91fd.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-29T10:54:37.740-07:00",
