@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-30T16:25:58-07:00",
+  generatedAt: "2026-12-30T16:26:53-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -76,6 +76,21 @@ window.CGC_DATA = {
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-29T10:54:37.740-07:00",
     "expiresAt": "2027-01-01T10:54:37.740-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
+  },
+  {
+    "sheetRow": 1020,
+    "createdAt": "2026-12-28T07:00:00.000Z",
+    "brand": "Ultimate Dining",
+    "ref": "GCFC-F14814",
+    "faceValue": "100",
+    "saleValue": "90",
+    "discount": "0.1",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f256d2032865e20a983b77.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-30T16:26:51.176-07:00",
+    "expiresAt": "2027-01-02T16:26:51.177-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
