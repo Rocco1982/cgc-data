@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-29T23:40:00-07:00",
+  generatedAt: "2026-12-30T00:04:00-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -110,21 +110,6 @@ window.CGC_DATA = {
     "nonExpiring": false
   },
   {
-    "sheetRow": 998,
-    "createdAt": "2026-12-27T07:00:00.000Z",
-    "brand": "Bass Pro Shop",
-    "ref": "GCFC-G79064",
-    "faceValue": "100",
-    "saleValue": "85",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f4de30bbacf0a05611c5ad.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-27T16:55:45.088-07:00",
-    "expiresAt": "2026-12-30T00:00:00.000-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
     "sheetRow": 999,
     "createdAt": "2026-12-27T07:00:00.000Z",
     "brand": "Canadian Tire",
@@ -136,21 +121,6 @@ window.CGC_DATA = {
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-27T13:24:35.579-07:00",
     "expiresAt": "2026-12-30T13:24:35.579-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
-    "sheetRow": 1004,
-    "createdAt": "2026-12-27T07:00:00.000Z",
-    "brand": "Sephora",
-    "ref": "GCFC-X25826",
-    "faceValue": "100",
-    "saleValue": "85",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2581bfc17decc45fa0373.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-27T17:22:08.039-07:00",
-    "expiresAt": "2026-12-30T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
