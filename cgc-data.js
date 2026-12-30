@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-30T16:30:46-07:00",
+  generatedAt: "2026-12-30T16:31:37-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -106,21 +106,6 @@ window.CGC_DATA = {
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-27T18:36:27.315-07:00",
     "expiresAt": "2026-12-30T18:36:27.316-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
-    "sheetRow": 987,
-    "createdAt": "2026-12-26T07:00:00.000Z",
-    "brand": "Starbucks",
-    "ref": "GCFC-U09283",
-    "faceValue": "100",
-    "saleValue": "85",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2518c6630fc6c0b598b91.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "12/29/2026",
-    "expiresAt": "2027-01-01T00:00:00.000-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
