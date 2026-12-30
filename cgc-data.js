@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-30T12:46:04-07:00",
+  generatedAt: "2026-12-30T12:51:00-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -25,8 +25,8 @@ window.CGC_DATA = {
     "brand": "Subway",
     "ref": "GCFC-H57089",
     "faceValue": "40",
-    "saleValue": "36",
-    "discount": "0.1",
+    "saleValue": "34",
+    "discount": "0.15",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f00e08717d5dd4e18e3bb5.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-29T12:45:15.048-07:00",
