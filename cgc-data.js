@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-31T10:32:00-07:00",
+  generatedAt: "2026-12-31T10:49:00-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -40,8 +40,8 @@ window.CGC_DATA = {
     "brand": "Sephora",
     "ref": "GCFC-P01847",
     "faceValue": "50",
-    "saleValue": "45",
-    "discount": "0.1",
+    "saleValue": "42.5",
+    "discount": "0.15",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f2581bfc17decc45fa0373.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-30T10:45:01.809-07:00",
