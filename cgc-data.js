@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2026-12-31T14:37:14-07:00",
+  generatedAt: "2026-12-31T14:38:15-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -18,6 +18,21 @@ window.CGC_DATA = {
     "expiresAt": "2100-01-01T00:59:00.000-07:00",
     "saleRoute": "FAST_CASH",
     "nonExpiring": true
+  },
+  {
+    "sheetRow": 1050,
+    "createdAt": "2026-12-31T07:00:00.000Z",
+    "brand": "Way Spa",
+    "ref": "GCFC-X24020",
+    "faceValue": "100",
+    "saleValue": "90",
+    "discount": "0.1",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a6963fe4869c3e7fe0bdabb.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2026-12-31T14:38:13.700-07:00",
+    "expiresAt": "2027-01-03T14:38:13.701-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
   },
   {
     "sheetRow": 1040,
