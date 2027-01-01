@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2027-01-01T15:07:03-07:00",
+  generatedAt: "2027-01-01T15:17:59-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -130,8 +130,8 @@ window.CGC_DATA = {
     "brand": "Keg Steakhouse",
     "ref": "GCFC-V66891",
     "faceValue": "50",
-    "saleValue": "45",
-    "discount": "0.1",
+    "saleValue": "42.5",
+    "discount": "0.15",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f25247663e5f92fff7a091.png",
     "marketStatus": "buyer_interest",
     "listedAt": "2026-12-31T14:37:12.722-07:00",
