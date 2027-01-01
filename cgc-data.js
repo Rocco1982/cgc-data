@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2027-01-01T06:55:55-07:00",
+  generatedAt: "2027-01-01T07:12:11-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -108,21 +108,6 @@ window.CGC_DATA = {
     "expiresAt": "2100-01-01T00:59:00.000-07:00",
     "saleRoute": "FAST_CASH",
     "nonExpiring": true
-  },
-  {
-    "sheetRow": 1022,
-    "createdAt": "2026-12-29T07:00:00.000Z",
-    "brand": "La Vie en Rose",
-    "ref": "GCFC-S67114",
-    "faceValue": "60",
-    "saleValue": "51",
-    "discount": "0.15",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f01420481c62deba074b2b.jfif",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2026-12-29T12:56:39.478-07:00",
-    "expiresAt": "2027-01-01T12:56:39.478-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
   },
   {
     "sheetRow": 1027,
