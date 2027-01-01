@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2027-01-01T14:48:00-07:00",
+  generatedAt: "2027-01-01T14:55:33-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -106,6 +106,21 @@ window.CGC_DATA = {
     "marketStatus": "buyer_interest",
     "listedAt": "2027-01-01T13:57:45.307-07:00",
     "expiresAt": "2027-01-04T13:57:45.307-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
+  },
+  {
+    "sheetRow": 1064,
+    "createdAt": "2027-01-01T07:00:00.000Z",
+    "brand": "Indigo",
+    "ref": "GCFC-Y95678",
+    "faceValue": "60",
+    "saleValue": "54",
+    "discount": "0.1",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a050e6e601d54df82522925.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2027-01-01T14:55:30.849-07:00",
+    "expiresAt": "2027-01-04T14:55:30.850-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
