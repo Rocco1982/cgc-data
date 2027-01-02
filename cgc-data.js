@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2027-01-02T00:36:57-07:00",
+  generatedAt: "2027-01-02T00:37:03-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -91,21 +91,6 @@ window.CGC_DATA = {
     "marketStatus": "buyer_interest",
     "listedAt": "2027-01-01T14:55:30.849-07:00",
     "expiresAt": "2027-01-04T14:55:30.850-07:00",
-    "saleRoute": "STANDARD_SALE",
-    "nonExpiring": false
-  },
-  {
-    "sheetRow": 1065,
-    "createdAt": "2027-01-01T07:00:00.000Z",
-    "brand": "Walmart",
-    "ref": "GCFC-D39427",
-    "faceValue": "150",
-    "saleValue": "135",
-    "discount": "0.1",
-    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f25113663e5f92fff74bee.png",
-    "marketStatus": "buyer_interest",
-    "listedAt": "2027-01-01T20:17:25.737-07:00",
-    "expiresAt": "2027-01-04T20:17:25.738-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
