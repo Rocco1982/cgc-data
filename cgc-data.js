@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2027-01-02T08:41:59-07:00",
+  generatedAt: "2027-01-02T08:51:58-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -220,8 +220,8 @@ window.CGC_DATA = {
     "brand": "Melanie Lyne",
     "ref": "GCFC-W89536",
     "faceValue": "67.79",
-    "saleValue": "61.01",
-    "discount": "0.1",
+    "saleValue": "57.62",
+    "discount": "0.15",
     "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/6a69642c4869c3e7fe0bf158.png",
     "marketStatus": "buyer_interest",
     "listedAt": "12/31/2026",
