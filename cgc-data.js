@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2027-01-01T18:23:56-07:00",
+  generatedAt: "2027-01-01T18:35:36-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -121,6 +121,21 @@ window.CGC_DATA = {
     "marketStatus": "buyer_interest",
     "listedAt": "2027-01-01T14:55:30.849-07:00",
     "expiresAt": "2027-01-04T14:55:30.850-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
+  },
+  {
+    "sheetRow": 1066,
+    "createdAt": "2027-01-01T07:00:00.000Z",
+    "brand": "Best Buy",
+    "ref": "GCFC-J59484",
+    "faceValue": "300",
+    "saleValue": "270",
+    "discount": "0.1",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f24fa6f50d9ecd2e236fb4.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2027-01-01T18:35:33.728-07:00",
+    "expiresAt": "2027-01-04T18:35:33.729-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
