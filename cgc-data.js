@@ -1,5 +1,5 @@
 window.CGC_DATA = {
-  generatedAt: "2027-01-02T10:08:14-07:00",
+  generatedAt: "2027-01-02T10:08:43-07:00",
   source: "Gift Card Book and Balances / Main",
   sort: "Created At descending (active released cards — Standard Sale (72h) + Fast Cash (no expiry))",
   expiryDays: 3, // Applies to STANDARD_SALE only; use deal.expiresAt + route for individual cards.
@@ -106,6 +106,21 @@ window.CGC_DATA = {
     "marketStatus": "buyer_interest",
     "listedAt": "2027-01-01T18:35:33.728-07:00",
     "expiresAt": "2027-01-04T18:35:33.729-07:00",
+    "saleRoute": "STANDARD_SALE",
+    "nonExpiring": false
+  },
+  {
+    "sheetRow": 1069,
+    "createdAt": "2027-01-01T07:00:00.000Z",
+    "brand": "Aritzia",
+    "ref": "GCFC-M93008",
+    "faceValue": "265.55",
+    "saleValue": "239",
+    "discount": "0.1",
+    "image": "https://assets.cdn.filesafe.space/FxfSu0nbVobswu1XWMTK/media/69f00e08717d5dd4e18e3bb2.png",
+    "marketStatus": "buyer_interest",
+    "listedAt": "2027-01-02T10:08:40.637-07:00",
+    "expiresAt": "2027-01-05T10:08:40.637-07:00",
     "saleRoute": "STANDARD_SALE",
     "nonExpiring": false
   },
